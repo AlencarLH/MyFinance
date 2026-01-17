@@ -1,0 +1,20 @@
+#Arquivos do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+#Variaveis de ambiente
+.env
+
+#Credenciais do Google
+credentials/
+token.json
+credentials.json
+client_secret.json
+
+#Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ignored Data
+data_from_email/

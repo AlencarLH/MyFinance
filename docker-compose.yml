@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  myfinance-app:
+    build: .
+    container_name: myfinance-container
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./database:/app/database
+      - ./credentials:/app/credentials
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
