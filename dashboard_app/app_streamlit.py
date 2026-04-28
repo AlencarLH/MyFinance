@@ -185,8 +185,7 @@ def main():
     st.markdown("### Detalhamento de Gastos")
     
    
-    unique_categories = df['category'].unique()
-    unique_categories.sort() 
+    unique_categories = sorted([c for c in df['category'].unique() if c is not None and str(c) != 'nan'])
    
     raw_colors = (
         px.colors.qualitative.Bold + 
